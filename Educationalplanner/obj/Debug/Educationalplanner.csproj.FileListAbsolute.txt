@@ -1,0 +1,45 @@
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.exe.config
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.exe
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.pdb
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.csprojResolveAssemblyReference.cache
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.Form1.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.Properties.Resources.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.csproj.GenerateResource.Cache
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.exe
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.pdb
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.CoursesForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Debug\System.Data.SQLite.dll
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Debug\System.Data.SQLite.xml
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.TasksForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.ExamsForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.ScheduleForm.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.exe.config
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.exe
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.pdb
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.exe
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.pdb
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\System.Data.SQLite.dll
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\System.Data.SQLite.xml
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.csprojResolveAssemblyReference.cache
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.CoursesForm.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.ExamsForm.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.Form1.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.Properties.Resources.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.ScheduleForm.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.TasksForm.resources
+C:\Users\BARAN PC\Desktop\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.csproj.GenerateResource.Cache
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.exe.config
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.exe
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.pdb
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.exe
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\Educationalplanner.pdb
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\System.Data.SQLite.dll
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\bin\Debug\System.Data.SQLite.xml
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.csprojResolveAssemblyReference.cache
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.CoursesForm.resources
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.ExamsForm.resources
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.Form1.resources
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.Properties.Resources.resources
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.ScheduleForm.resources
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.TasksForm.resources
+F:\پایتون\project\Educationalplanner\Educationalplanner\Educationalplanner\obj\Debug\Educationalplanner.csproj.GenerateResource.Cache

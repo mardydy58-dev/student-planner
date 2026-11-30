@@ -1,0 +1,14 @@
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Release\Educationalplanner.exe.config
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Release\Educationalplanner.exe
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Release\Educationalplanner.pdb
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Release\System.Data.SQLite.dll
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\bin\Release\System.Data.SQLite.xml
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.CoursesForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.ExamsForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.Form1.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.Properties.Resources.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.ScheduleForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.TasksForm.resources
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.csproj.GenerateResource.Cache
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.exe
+C:\Users\BARAN PC\Desktop\پروزه\Educationalplanner\Educationalplanner\obj\Release\Educationalplanner.pdb
